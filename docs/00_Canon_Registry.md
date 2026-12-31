@@ -1,7 +1,7 @@
 # EDRATH — CANON REGISTRY
 
 **Document:** Project Canon and Decision Log  
-**Version:** 2.6  
+**Version:** 2.7  
 **Status:** Approved Foundational Canon
 
 This registry records the approved foundational decisions for Edrath, including the 629-root Edraen inventory, compound rules, Edraen Standard Grammar v3.3, the five continents, the initial country-name plan, broad continental climate and geography, and the foundational premise for humanity.
@@ -922,7 +922,7 @@ The following material remains open for future development:
 2. Precise locations and extents of geographic features beyond the approved broad profiles.
 3. Country borders, size, precise placement, governments, and political histories beyond the approved human-led institutional premise.
 4. Detailed definitions of non-human races and peoples, their subraces, relationships, cultures, religions, and civilizations. See [Race Design Workshop](peoples/Race_Design_Workshop.md); proposals are not canon until explicitly approved.
-5. The supporting lore for humanity's established superiority and Dravkhar's historical prominence; Dravkhar's etymology; its origins and exact regional distribution; the identities of other human subraces; and any later-defined bloodline distinctions.
+5. The supporting lore for humanity's established superiority and Dravkhar's historical prominence; Dravkhar's etymology; its origins and exact regional distribution; the identities of further human subraces beyond Dravkhar and Golmaen; and any later-defined bloodline distinctions.
 6. Further Edraen vocabulary, idioms, conversational registers, and carefully documented refinements beyond Edraen Standard Grammar v3.3. See [Edraen Standard Grammar & Usage](language/Edraen_Standard_Grammar.md).
 7. Historical events, conflicts, cosmological details, and narrative lore. A separate **proposed cosmology narrative** is maintained in [The War of the Firstborn](cosmology/The_War_of_the_Firstborn.md). It is a working draft, not approved foundational canon; its names, counts, and cosmological claims must not be treated as finalized until explicitly approved.
 8. Whether additional countries are needed as the setting develops.
@@ -940,6 +940,16 @@ In particular:
 - The origin of the universe, the War of the Firstborn, the creation-game on Edrath, the divine/mortal time difference, the Veylith's roles, and the Axiom's nature remain proposed cosmology.
 - Do not use this draft to explain humanity's established superiority, Dravkhar potential, or the origins of any other race.
 - No mortal race is designated the current divine competition's MVP; other races have not yet been developed sufficiently for that comparison.
+
+## 13. APPROVED GOLMAEN AND HELL FOUNDATIONS
+
+- Golmaen are a second approved human subrace, with inherited enhanced biology and divine blessings, a maximum natural lifespan of 160 years and rarity of approximately one per 10,000 Dravkhar. See [Humanity](peoples/Humanity.md) for inheritance and manifestations.
+- Hell exists, contains numerous demons and is ruled by the strongest demon ever to exist, still unsurpassed.
+- Souls constitute Hell's currency and wealth, contributing to social standing.
+- Hell has a native language independent of Edraen and mortal tongues. Demonic names are not Edraen compounds.
+- Urzumai, Demon of Greed, is an archdemon among Hell's wealthiest major figures but physically weakest among major demons. He is a reliable, manipulative covenant businessman, with physical mortal-world access dependent on a pact.
+- Demon of Slaughter is an established economic competitor with numerous mortal assassin covenants.
+- See [Hell and Demonic Covenants](cosmology/Hell_and_Demonic_Covenants.md) for approved details and unresolved boundaries. These decisions do not approve the proposed Firstborn cosmology or establish universal pact restrictions for all demons.
 
 ## CANON RULE
 
