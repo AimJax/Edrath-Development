@@ -1,7 +1,7 @@
 # EDRATH — CANON REGISTRY
 
 **Document:** Project Canon and Decision Log  
-**Version:** 2.7  
+**Version:** 2.8  
 **Status:** Approved Foundational Canon
 
 This registry records the approved foundational decisions for Edrath, including the 629-root Edraen inventory, compound rules, Edraen Standard Grammar v3.3, the five continents, the initial country-name plan, broad continental climate and geography, and the foundational premise for humanity.
@@ -920,7 +920,7 @@ The following material remains open for future development:
 
 1. The relative placement, shape, and size of the five continents, plus exact coastlines and detailed maps.
 2. Precise locations and extents of geographic features beyond the approved broad profiles.
-3. Country borders, size, precise placement, governments, and political histories beyond the approved human-led institutional premise.
+3. Exact country borders, size and placement, and governments and histories beyond approved country-specific foundations (including Edevane).
 4. Detailed definitions of non-human races and peoples, their subraces, relationships, cultures, religions, and civilizations. See [Race Design Workshop](peoples/Race_Design_Workshop.md); proposals are not canon until explicitly approved.
 5. The supporting lore for humanity's established superiority and Dravkhar's historical prominence; Dravkhar's etymology; its origins and exact regional distribution; the identities of further human subraces beyond Dravkhar and Golmaen; and any later-defined bloodline distinctions.
 6. Further Edraen vocabulary, idioms, conversational registers, and carefully documented refinements beyond Edraen Standard Grammar v3.3. See [Edraen Standard Grammar & Usage](language/Edraen_Standard_Grammar.md).
@@ -950,6 +950,10 @@ In particular:
 - Urzumai, Demon of Greed, is an archdemon among Hell's wealthiest major figures but physically weakest among major demons. He is a reliable, manipulative covenant businessman, with physical mortal-world access dependent on a pact.
 - Demon of Slaughter is an established economic competitor with numerous mortal assassin covenants.
 - See [Hell and Demonic Covenants](cosmology/Hell_and_Demonic_Covenants.md) for approved details and unresolved boundaries. These decisions do not approve the proposed Firstborn cosmology or establish universal pact restrictions for all demons.
+
+## 14. APPROVED EDEVANE FOUNDATION
+
+[Edevane](geography/Edevane.md) records twenty approved kingdom decisions for the late Eldravar era on Othmere, including geography, territorial dominance, government, law, economy, demographics, religion, culture, architecture, technology, military, settlements, infrastructure and foreign relations. Exact maps, names and subsequent political history remain open. Game-specific settlement counts are planning targets rather than a canonical census.
 
 ## CANON RULE
 
