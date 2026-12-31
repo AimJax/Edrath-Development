@@ -37,7 +37,7 @@ Professional standing military: Royal Army (defence and campaigns), Royal Guard 
 
 ## 17–19. Capital, settlements and infrastructure
 Capital is Othmere's largest and most magnificent city, on the principal river. Seven major districts: Royal Citadel (palace and gardens), Administrative Quarter (council, courts, offices), Noble Quarter (mansions and luxury), Commercial Quarter (markets, banks, guilds), Academic Quarter (universities, libraries, magical academies), Industrial Quarter (workshops, warehouses, construction yards), Residential Quarter (working-class homes, taverns, communal spaces). The Kharn childhood home is in a working-class neighbourhood on the outskirts.
-Six major regional centres: capital, three additional human cities, one elven city, one dwarven city. DNU settlement plan: eight towns, twelve villages, ten hamlets/isolated settlements, 36 total including cities. This is a playable-world planning target, not an exhaustive census of canonical Edevane. Six geographical regions planned; names, boundaries and individual settlements open. Names should be memorable and consistent, using Edraen where appropriate without invented etymologies.
+Six major regional centres: capital, three additional human cities, one elven city, one dwarven city. DNU settlement plan: eight towns, twelve villages, ten hamlets/isolated settlements, 36 total including cities. This is a playable-world planning target, not an exhaustive census of canonical Edevane. Six geographical regions and their playable settlements are approved in section 21; boundaries remain open. Names should be memorable and consistent, using Edraen where appropriate without invented etymologies.
 Paved royal highways, gravel/dirt regional roads, mountain passes with bridges and tunnels, river ferries and barges, coastal shipping, horse-drawn passenger carriages, inns, stables, trading posts and guard stations. Wealthy areas better maintained than poor communities.
 
 ## 20. International relations
@@ -47,4 +47,78 @@ Brackenfell: historical military rival resentful of territorial losses. Morcant:
 Aldrath, Vareth and Maelvorn Eldravar are successive kings. Maelvorn's reign ends with the destruction of the ruling dynasty in DNU; his unrecognized illegitimate toddler survives, with royal ancestry but no official title or automatic succession rights. His future is reserved for another game. Exact succession statutes, other branches and post-collapse government remain open.
 
 ## Scope
-These twenty decisions establish the kingdom foundation, not a complete history or map. Currency, taxes, population totals, founding dates, named regions and settlements, noble houses, council personalities, specific festivals, military details and wider magic rules remain open. Other countries' internal histories are not defined here.
+These twenty decisions establish the kingdom foundation, not a complete history or map. Currency, taxes, population totals, founding dates, noble houses, council personalities, specific festivals, military details and wider magic rules remain open. Other countries' internal histories are not defined here.
+
+## 21. Approved regional and settlement registry
+
+All six provinces and 36 playable settlements are approved for the late Eldravar era. Names are proper names without established Edraen etymologies. The registry is not an exhaustive national census.
+
+### Aldermere — Central Heartlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Auremont | City | Royal capital, political, economic and cultural centre; Kharn childhood neighbourhood on outskirts |
+| Goldford | Town | River trade |
+| Westbridge | Town | Commercial crossroads and carriage station |
+| Millbrook | Village | Grain and watermills |
+| Roselyn | Village | Orchards, gardens and traditional cottages |
+| Oakstead | Village | Carpentry, livestock and farming |
+| Briarwell | Hamlet | Quiet agriculture |
+| Stillwater | Hamlet | Riverside fishing |
+
+### Durnheim — Northern Highlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Gravenhold | City | Dwarven capital, metallurgy and engineering; mountain-carved halls |
+| Kragden | Town | Mining commerce and smithing |
+| Nordpass | Town | Mountain crossing and caravan trade |
+| Eldenwood | Village | Forestry, hunting and timber |
+| Bramhold | Village | Quarrying, masonry and mountain agriculture |
+| Winterrest | Hamlet | Isolated community beneath snowy peaks |
+
+### Thalewyn — Western Woodlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Evendral | City | Elven capital, magical academies and artistic heritage |
+| Lunareth | Town | Enchanting workshops, magical commerce and scholarship |
+| Sylvaren | Village | Herbal medicine, alchemy and botanical cultivation |
+| Willowmere | Village | Lakeside fishing and crafts |
+| Mosshaven | Hamlet | Secluded ancient woodland |
+| Duskgrove | Hamlet | Remote forest near mysterious ruins |
+
+### Rosemarch — Eastern Lowlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Valencourt | City | Aristocratic estates, luxury commerce and fine wines |
+| Amberfield | Town | Vineyards, wine and agricultural trade |
+| Bellmere | Village | Beekeeping, orchards and confectionery |
+| Wheatmoor | Village | Grain fields and agricultural labour |
+| Lavelle | Hamlet | Quiet countryside surrounded by noble estates |
+
+### Seabourne — Southern Coastlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Port Marlowe | City | International trade, shipyards, naval headquarters and merchant guilds |
+| Marleigh | Town | Seafood commerce, salt production and coastal markets |
+| Driftwood | Village | Fishing and boatbuilding |
+| Gullshore | Village | Coastal farming, fishing and ferries |
+| Whitecliff | Hamlet | Cliffside community |
+| Lantern's Rest | Hamlet | Remote lighthouse and seafaring community |
+
+### Ostervald — Annexed Borderlands
+
+| Settlement | Type | Identity |
+|---|---|---|
+| Varenstadt | City | Historic provincial centre, traditional markets and former foreign institutions |
+| Karsberg | Town | Regional commerce, historic fortifications and craftsmanship |
+| Hohenfeld | Village | Highland agriculture, livestock and traditions |
+| Rostwald | Hamlet | Historic secluded woodland community |
+| Drevik | Hamlet | Remote community near abandoned fortifications |
+
+Regional character: Aldermere is the fertile royal heartland; Durnheim features mountains, snowy peaks, pine valleys and dwarven architectural influence; Thalewyn contrasts elegant inhabited forests with mysterious wilderness; Rosemarch combines picturesque vineyards and aristocratic wealth with agricultural inequality; Seabourne has cosmopolitan ports, cliffs, beaches and maritime traditions; Ostervald retains pre-annexation architecture, festivals, cuisine and communal identity amid political tension. Ostervald was annexed during Maelvorn's conquests; its former nationality and exact placement remain open. Provincial boundaries, physical geography, population totals and exact settlement locations remain undecided.
+
+Allocation: six cities (four human, one elven, one dwarven), eight towns, twelve villages and ten hamlets. Total: 36.
