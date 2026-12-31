@@ -1,7 +1,7 @@
 # EDRATH — HUMANITY
 
 **Document:** Human Foundation and Subrace Design  
-**Version:** 0.2  
+**Version:** 0.3  
 **Status:** Approved Core Premise — Some Lore Deferred
 
 ## 1. HUMANITY'S PLACE IN EDRATH
@@ -82,6 +82,25 @@ The name **Dravkhar** is settled, but its literal Edraen etymology is not. The e
 
 The subrace's core design above is approved. Its supporting lore, origins, historical explanation, exact regional distribution, and any distinctions among particular bloodlines remain deferred. No explanation involving gods, villains, or major events is established by this design entry.
 
+### Golmaen — The Divine-descended Human Subrace
+
+**Status:** Approved core design, 31 December 2026. Formal Edraen etymology deferred.
+
+Golmaen descend from ancient humans whose divine blessings permanently altered their hereditary biology. Every Golmaen is born with an active inherited divine blessing, distinct from their enhanced biological baseline. Only extraordinary supernatural intervention is known to remove that blessing; ancestry and inherited physiology persist. Vaelthor Aurevath (Project DNU) is the established exceptional case.
+
+- Natural maximum lifespan approximately 160 years; normal fertility.
+- Baseline physiology substantially exceeds ordinary humans: strength, speed, reflexes, endurance, agility, durability, natural recovery, metabolism and disease resistance. Captain America is an out-of-universe benchmark, not a literal numerical specification. No immortality or supernatural regeneration from biology alone.
+- Visual signature: deep golden-amber, honey or bronze-ringed irises (not glowing); jet-black to dark bronze-brown hair, warm ivory to light bronze skin, statuesque athletic proportions, defined facial structures, commanding presence. Typical male height 185–200 cm; female 170–185 cm. Hair silvers with age. Individual variation remains possible.
+- Current demographic ratio: approximately one Golmaen per 10,000 Dravkhar, not per 10,000 total humans. Regional distribution unspecified. Rarity limits encounters between Golmaen partners; fertility is not impaired.
+- Golmaen × Golmaen: Golmaen offspring. Golmaen × Dravkhar: 30% Golmaen, 70% Dravkhar. Other crosses and detailed genetic mechanisms remain open. Ratio is a demographic snapshot, not an immutable equilibrium.
+- Immense social prestige and economic value of their services; commanding presence without seeking attention. They embody the visual ideal of a powerhouse or commander. Personality, occupation and legal rank are not biologically predetermined.
+
+#### Divine manifestations
+
+Hybrid inheritance: a shared divine foundation with variable manifestations. Genetics and chance determine nature, magnitude and number of manifestations; powerful parents do not guarantee equally powerful offspring. Multiple manifestations are possible. Training develops potential. Established examples: Divine Strength (extraordinary physical power), Divine Magic (potential to rival an Elder High Elf), Divine Intellect (extraordinary comprehension and reasoning). Exact shared effects, probabilities, ceilings, other manifestations and the Elder High Elf definition remain open. Golmaen remain mortal humans; blessings do not establish authority over souls or the underworld.
+
+Dravkhar retain their established broad developmental potential and ordinary biological baseline; Golmaen have exceptional baseline physiology plus inherited divine power. Rare Dravkhar outliers can surpass individual Golmaen in realized mastery. No universal ranking in every discipline is implied.
+
 ## 4. DESIGN FRAMEWORK FOR OTHER RACES
 
 The human subrace model is also a general starting framework for the other peoples of Edrath. Other races may have subraces with distinct appearances, specialties, and defining traits, where that structure fits the race.
@@ -100,7 +119,7 @@ A race or subrace can live outside its ancestral homeland, and no population sho
 The following points remain open:
 1. The underlying explanation and supporting lore for humanity's already-established primordial superiority; this is deferred for later discussion.
 2. The precise historical scope of humanity's role as a founding people.
-3. The number, names, and identities of the other human subraces.
+3. The number, names, and identities of further human subraces beyond Dravkhar and Golmaen.
 4. Dravkhar's formal Edraen etymology and literal compound analysis, to be revisited after the full Edraen dictionary is developed.
 5. Dravkhar's supporting lore, origins, exact regional distribution, and the reasons for its historical prominence.
 6. Whether and how particular Dravkhar bloodlines differ from one another.
